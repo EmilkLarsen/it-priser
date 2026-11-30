@@ -3,11 +3,11 @@
  "total_rows": 99199,
  "chains": {
   "obi_it": {
-   "products": 78813,
+   "products": 98846,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18002.4
+   "seconds": 9155.6
   }
  }
 }
