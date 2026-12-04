@@ -1,9 +1,13 @@
 {
  "date": "2026-12-04",
- "total_rows": 99255,
+ "total_rows": 99313,
  "chains": {
   "obi_it": {
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "products": 98928,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 9274.1
   }
  }
 }
