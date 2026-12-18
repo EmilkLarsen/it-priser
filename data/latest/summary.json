@@ -1,13 +1,13 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "total_rows": 105011,
  "chains": {
   "obi_it": {
-   "products": 105002,
+   "products": 39208,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 380,
-   "seconds": 12014.4
+   "expired": 0,
+   "seconds": 18002.8
   }
  }
 }
