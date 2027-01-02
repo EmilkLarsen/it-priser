@@ -3,7 +3,11 @@
  "total_rows": 105527,
  "chains": {
   "obi_it": {
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "products": 105525,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 12161.1
   }
  }
 }
